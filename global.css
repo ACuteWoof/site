@@ -189,6 +189,11 @@ textarea {
 	border-color: var(--bg2);
 }
 
+button:hover {
+	background-color: var(--bg1);
+	cursor: pointer;
+}
+
 table {
 	border-collapse: collapse;
 }
@@ -273,12 +278,19 @@ body.chat {
 	flex-grow: 1;
 }
 
-.chat-content .item img {
-	/* max-height: 20rem; */
+header.webrtc {
+	background-color: var(--bg_s);
+	border: 2px solid var(--bg1);
+	width: 100%;
+	padding: 0 !important;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
 }
 
-.chat-content .item video {
-	/* max-height: 20rem; */
+.call-buttons {
+	display: flex;
+	flex-direction: row-reverse;
 }
 
 textarea#message {
