@@ -104,6 +104,26 @@
   animation: fadeout 5s ease-in-out forwards;
 }
 
+
+/* Regular weight */
+@font-face {
+  font-family: "Woof Font";
+  src: url("/assets/woof-writes-Regular.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Bold weight (uses the same font-family name) */
+@font-face {
+  font-family: "Woof Font";
+  src: url("/assets/woof-writes-Bold.otf") format("otf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 @keyframes fadeout {
   from {
     background-color: var(--bg_s);
