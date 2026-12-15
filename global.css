@@ -1,4 +1,42 @@
 :root {
+  /* Base00–Base07 */
+  --bg:   #000000; /* Base00 */
+  --bg_s: #121212; /* Base01 */
+  --bg0:  #222222; /* Base02 */
+  --bg1:  #333333; /* Base03 */
+  --bg2:  #999999; /* Base04 */
+  --bg3:  #c1c1c1; /* Base05 */
+  --bg4:  #999999; /* Base06 */
+
+  --fg:   #c1c1c1; /* Base07 */
+  --fg1:  #c1c1c1;
+  --fg2:  #999999;
+  --fg3:  #999999;
+  --fg4:  #444444;
+
+  /* Base08–Base0F */
+  --red:    #5f8787; /* Base08 */
+  --orange: #aaaaaa; /* Base09 */
+  --yellow: #8c7f70; /* Base0A */
+  --green:  #9b8d7f; /* Base0B */
+  --aqua:   #aaaaaa; /* Base0C */
+  --blue:   #888888; /* Base0D */
+  --purple: #999999; /* Base0E */
+  --gray:   #444444; /* Base0F */
+
+  /* Dim variants */
+  --red-dim:    #5f8787;
+  --orange-dim: #aaaaaa;
+  --yellow-dim: #8c7f70;
+  --green-dim:  #9b8d7f;
+  --aqua-dim:   #aaaaaa;
+  --blue-dim:   #888888;
+  --purple-dim: #999999;
+  --gray-dim:   #333333;
+}
+
+
+:root[data-theme="gruvbox"] {
   --bg: #1d2021;
   --bg_s: #282828;
   --bg0: #32302f;
