@@ -301,8 +301,7 @@ button,
 select,
 textarea {
   background-color: var(--bg_s);
-  border-color: var(--bg1);
-  border-style: solid;
+  border: 1px solid var(--bg1);
   color: var(--fg1);
   box-sizing: border-box;
   padding: 0.25rem;
@@ -311,7 +310,6 @@ textarea {
   max-width: 100%;
   outline: none;
   box-shadow: none;
-  border-color: var(--bg2);
 }
 
 button:hover {
