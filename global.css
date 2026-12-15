@@ -1,4 +1,7 @@
 :root {
+	--swan: #FFD1DC;
+	--woof: #8c7f70;
+
   /* Base00–Base07 */
   --bg:   #000000; /* Base00 */
   --bg_s: #121212; /* Base01 */
@@ -389,11 +392,11 @@ body.chat {
 }
 
 .woof {
-  color: var(--yellow);
+  color: var(--woof);
 }
 
 .swan {
-  color: var(--purple);
+  color: var(--swan);
 }
 
 .message-form-item {
