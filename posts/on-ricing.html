@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Some thoughts on ricing, functionality, and beauty." />
+    <meta name="author" content="Vithushan Sutharsan (ACuteWoof)" />
+    <meta name="theme-color" content="#689d6a" />
+    <link rel="icon" type="image/png" href="/assets/images/icon.png" />
+    <title>On ricing</title>
+    <!--<link rel="stylesheet" href="tailwind.css" >-->
+    
+    <link rel="stylesheet" href="../global.css" />
+  </head>
+  <body>
+    <header>
+      <a href="/">Home</a>
+      <a href="https://books.lewoof.xyz">Book store</a>
+      <a href="https://os.lewoof.xyz">Arch respin</a>
+    </header>
+    <article>
+      <h1 class="title">On ricing</h1>
+      <div class="toc"><ul>
+<li><a href="#beauty-and-function" id="toc-beauty-and-function">Beauty
+and function</a></li>
+<li><a href="#my-rice" id="toc-my-rice">My rice</a>
+<ul>
+<li><a href="#menu-and-scripts" id="toc-menu-and-scripts">Menu and
+scripts</a></li>
+<li><a href="#sway" id="toc-sway">Sway</a></li>
+<li><a href="#wallpaper" id="toc-wallpaper">Wallpaper</a></li>
+<li><a href="#applications" id="toc-applications">Applications</a></li>
+<li><a href="#showcase" id="toc-showcase">Showcase</a></li>
+</ul></li>
+</ul></div>
+      <p>Despite the topic being something I would write a guide on,
+      this post is not a guide. You will find it to be annoying if you
+      try to read it as one.</p>
+      <h1 id="beauty-and-function">Beauty and function</h1>
+      <p>For about five years I have been using Arch Linux (including
+      respins, mainly WoofOS) daily. As a consequence of my having had a
+      lot of free time with no other hobbies, I’ve reconfigured my
+      entire desktop multiple times. For the most part I stuck to
+      changing the appearance, but I have also switched between tools to
+      see if I like the workflow of one thing or another.</p>
+      <p>In the time that I have spent ricing, I — and I suppose most of
+      you reading this — have come across many a recording of a terminal
+      animating in to a tiling window manager that looks as sweet as
+      cotton candy, slowly revealing neofetch, and another window
+      animated in to show an audio visualizer. These, what we call
+      rices, are undoubtedly beautiful, cute, pretty, etc., depending on
+      whatever they’re trying to be, and they take a considerable amount
+      of thought and effort to be put together. Tempted by the results I
+      had seen, I spent hours every day inside <code>~/.config</code>,
+      changing every detail of my desktop to look just a little better;
+      and I enjoyed every moment of it. During my time in Wonderland
+      however, I used my computer mostly for working on things related
+      to ricing, including WoofOS, and to browse the web. There was
+      nothing about my rice that was really useful except to show folks
+      on the internet. Vanity is a strong word, but had I continued this
+      practice now, when I have important things to do on the computer,
+      it would not be anything but vain.</p>
+      <p>For a few years I settled with the defaults of WoofOS: qtile,
+      dunst, rofi, all on tokyonight, for I spent most of the time
+      focused on school, and on the computer working on files outside
+      <code>~/.config</code>. In those years however, I did write a few
+      scripts and mapped them to keybinds, which I eventually realized
+      was what my ricing should have been based on. Since then, I have
+      switched to Sway, with a very minimal setup, and I have but a few
+      scripts around which my rice functions. I have discovered that
+      with my focus on function before glamour and beauty, the rice has
+      attained a level of beauty that I have not seen before. Now, to
+      the bystander, my rice may not look any more special than anything
+      else they’ve come across. The fact is that it is tailored to what
+      tools I use and what I do, and it is special in that my previous
+      rices felt like every other rice on the internet not just to the
+      bystander but to me as well.</p>
+      <p>It can be observed in many things, especially in ourselves,
+      that that which serves the purpose for which it was made to its
+      fullest extent is seen as beautiful in a sense purer than that
+      which simply tries to appeal to the senses. Things corrupt are not
+      beautiful, which is why illness in a part of the body that
+      prevents its function is not seen as beautiful without perversion
+      of the mind. For the same reason, we observe that deviation from
+      the natural order is, if not ugly, less beautiful than that which
+      is properly ordered.</p>
+      <blockquote>
+      <p>For Thou hast commanded, and so it is, that every inordinate
+      affection should be its own punishment.</p>
+      </blockquote>
+      <p>– Confessions, St. Augustine</p>
+      <p>St. Augustine, in his Confessions, is of course talking about
+      punishments for sins, but I do not see why said punishment cannot
+      be extended to beauty. In popular fiction (not post-modern, for
+      reasons I will not cover), evil — depravity where there should be
+      good — is depicted in a way that is appealing to the senses, it
+      typically appeals to the vices, with beauty just enough to exist
+      and deviate, but not enough to merit praise.</p>
+      <p>When something serves the purpose for which it was made, it is
+      good, and is thereby beautiful. That is perhaps why the beauty
+      that arises from the function of pieces of software seems to be
+      greater and in a sense, more fitting.</p>
+      <p>Nothing said above implies that parts of software, or parts of
+      any construction, should not be aimed at appealing to the senses.
+      My argument is simply that it should be appealing in a way that
+      binds well with its function, via the function, or at the very
+      least, without disrupting its function.</p>
+      <p>I have not studied beauty, nor art, nor colours, nor philosophy
+      in any real sense. Everything I say on those topics is merely what
+      I have observed and understood as an individual. I appreciate any
+      comments (through the text box in the footer that lets you send
+      messages) correcting any mistakes in my claims and/or giving your
+      insights. I may address them in another post if I see fit.</p>
+      <h1 id="my-rice">My rice</h1>
+      <h2 id="menu-and-scripts">Menu and scripts</h2>
+      <p>With the priority now given to functionality, I tried to make
+      as much use I reasonably could of bemenu. For which I have the
+      following scripts (all referenced scripts, unless otherwise
+      specified, can be found <a
+      href="https://github.com/acutewoof/scripts">here</a>):</p>
+      <ul>
+      <li><code>find-file.sh</code>: to look through files in my home
+      directory</li>
+      <li><code>find-man.sh</code>: to look through manual pages</li>
+      <li><code>find-notes.sh</code>: to look through my notes
+      directory</li>
+      <li><code>find-pass.sh</code>: to look through my passwords; the
+      password prompt is set to also be a menu so it does not distract
+      me from whatever is currently visible</li>
+      <li><code>find-rfc.sh</code>: to look through RFC documents; was
+      mostly important back when I was writing and reading about
+      networking</li>
+      <li><code>bookmark.sh</code>: to look through universal bookmarks;
+      simply displays the contents of a text file</li>
+      <li><code>browse.sh</code>: to filter the bookmarks for URLs, and
+      opens the browser with the chosen URL</li>
+      <li><code>play-album.sh</code>: to play an album on MPD</li>
+      </ul>
+      <p>So when the computer logs me in, all I see is a random
+      wallpaper, until a keybind is pressed, at which point bemenu shows
+      up asking what to do. Launching anything therefore keeps
+      consistency since during the selection process since the same
+      program is called with the same configuration.</p>
+      <p>Some scripts are mapped directly to keybinds. A few are listed,
+      as I cannot remember all of them and I operate my computer with
+      muscle memory.</p>
+      <ul>
+      <li><code>super</code> <code>z</code>: downloads the file from the
+      URL currently copied, opens it in zathura</li>
+      <li><code>super</code> <code>y</code>: streams the copied YouTube
+      URL to MPV</li>
+      <li><code>super</code> <code>w</code>: appends the currently
+      copied to text to the bookmarks text file that is read in
+      <code>bookmark.sh</code></li>
+      </ul>
+      <h2 id="sway">Sway</h2>
+      <p>Other than bemenu of course, what is pulled into visibility is
+      the status bar, the content of which is the output of i3status.
+      i3status uses the default config, with only a change in the
+      colorscheme—which is the main change, along with the font, in
+      every configuration. The top bar is only visible when
+      <code>super</code> is held, for any keybind in my Sway
+      configuration always begins with holding <code>super</code>, and
+      information shown on the bar is useful when those keybinds are
+      used. There are gaps between windows as it allows me to
+      distinguish focused and unfocused windows more easily. I did not
+      find it as simple with the gaps disabled.</p>
+      <h2 id="wallpaper">Wallpaper</h2>
+      <p>Notice that the wallpaper serves no real purpose except as a
+      sign that the compositor is running. It is a component of the
+      setup that only appears when you are not doing anything useful
+      yet, as whenever something else is visible, the wallpaper is not
+      (I do not use transparency at all). The wallpaper then serves the
+      same purpose as a wallpaper on a wall in your house does. It is
+      there to make every other part of the house look cohesive, it has
+      beauty without being something that could be used, for that is its
+      function.</p>
+      <p>For my setup, I did not find it worth it to manually build a
+      wallpaper collection. I found one online, and I let Sway randomly
+      choose one for each monitor every time it runs. Most of it looks
+      beautiful, and the dark ones look very pleasant on my OLED display
+      (something that will play a part soon when discussing
+      colours).</p>
+      <h2 id="applications">Applications</h2>
+      <p>All of my applications, and my terminal follow the same
+      colourscheme, currently <code>base16-black-metal-gorgoroth</code>.
+      Everything uses Monaspace Neon as the font, as I find it easy to
+      read.</p>
+      <p>Colourschemes are a point I see treated as merely aesthetic, as
+      if they serve no real purpose than to look appealing in
+      screenshots. If that were the case, the colourscheme I picked
+      would be my last choice. I consider the main purpose of a
+      colourscheme to be that it makes elements easy to read, easy to
+      understand, and easy to distinguish. For this reason, I like the
+      dim colours of the theme, which allows me to work for long
+      periods, with or without blue light blocking glasses, without
+      feeling fatigued. The pitch black background also helps save power
+      on my laptop, as it has an OLED display (the primary display).
+      This theme certanily does not look as comfortable on my external
+      LCD display, but the inconvenience is negligible given how simple
+      it feels to use on my primary display.</p>
+      <p>I have a GTK theme that follows the same colours, with sharp
+      edges, and QT follows the same colours on fusion. Having all
+      programs follow the colourscheme keeps things consistent, and
+      removes the need for my eyes to adjust to what I’m looking at.</p>
+      <p>Additionally, I have Zathura configured to change colours to
+      match the theme, so documents are easier to read as well.</p>
+      <p>Neovim is also configured to the same colourscheme, as that is
+      where I spend most of my time. My browser, waterfox, is also
+      slightly modified to follow the colours. I could not modify all
+      parts of it, but I do not find it that important, as the terminal
+      serves most of my needs.</p>
+      <h2 id="showcase">Showcase</h2>
+      <p>That is all it takes for a rice to be beautiful through
+      functionality. Like what was said in the introduction to the post,
+      the appeal of a thing through how it properly functions is that it
+      is more beautiful by being good. A similar concept may certainly
+      be applied to the virtues of man. For regardless of the beauty of
+      the body, a corrupt man is most certainly not beautiful as a
+      whole, and it may eventually be reflected on his body.</p>
+      <p>Below are some pictures showing how the desktop looks for daily
+      use rather than with a terminal with a visualizer and
+      neofetch.</p>
+      <p><img src="/assets/images/posts/neovim.jpg"
+      alt="Neovim editing this post" /> <img
+      src="/assets/images/posts/neovim-split.jpg" alt="Neovim vsplit" />
+      <img src="/assets/images/posts/neovim-zathura.jpg"
+      alt="Neovim and zathura" /></p>
+    </article>
+    <footer>
+      <section id="contact">
+        <h2>Addresses, links, and contact</h2>
+        <ul>
+          <li>
+            Email:<!-- -->
+            <a target="_blank" href="mailto:contact@lewoof.xyz"
+              >contact@lewoof.xyz</a
+            >
+          </li>
+          <li>
+            Matrix:
+            <a href="https://matrix.to/#/@woof:matrix.lewoof.xyz"
+              >@woof:matrix.lewoof.xyz</a
+            >
+          </li>
+          <li>XMPP: lewoof@anonlounge.xyz</li>
+          <li>
+            Github:<!-- -->
+            <a target="_blank" href="https://github.com/acutewoof">acutewoof</a>
+          </li>
+          <li class="long-line">
+            Solana: GHHPYZDDyXmwPLnQPEBgXAD9FzZmDPhCbVRpgqxuEpQ3
+          </li>
+          <li class="long-line">
+            Bitcoin (native segwit): bc1qqzqw40g566rmyvafrccjagktmd9nqvyqwcz6jh
+          </li>
+          <li>
+            BuyMeACoffee:
+            <a target="_blank" href="https://www.buymeacoffee.com/acutewoof"
+              >acutewoof</a
+            >
+          </li>
+        </ul>
+
+        <form action="/api/index" method="post">
+          <textarea
+            maxlength="1800"
+            id="themessage"
+            placeholder="Leave a message. Provide in your message a way to contact you back if you want a response."
+            type="text"
+            name="message"
+            rows="3"
+          ></textarea>
+          <button id="sendbutton" type="submit">Send :P</button>
+        </form>
+      </section>
+    </footer>
+  </body>
+<script src="/global.js"></script></html>
