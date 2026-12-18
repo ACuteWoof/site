@@ -38,6 +38,39 @@
   --gray-dim: #333333;
 }
 
+:root[data-theme="pastel-midnight"] {
+  --bg:    #100D12;
+  --bg_s:  #191319;
+  --bg0:   #211921;
+  --bg1:   #2C222B;
+  --bg2:   #3B2D39;
+  --bg3:   #51404E;
+  --bg4:   #705A6B;
+
+  --fg:    #F5EAF0;
+  --fg0:   #E8D8E2;
+  --fg1:   #C9B7C2;
+  --fg2:   #A995A4;
+
+  --red:    #F28FA8;
+  --orange: #F2B38D;
+  --yellow: #EBD49A;
+  --green:  #B9D7B0;
+  --cyan:   #A9D9D2;
+  --blue:   #AFC9E8;
+  --purple: #D0B4E8;
+  --pink:   #F3B6D2;
+
+  --red-dim:    #754353;
+  --orange-dim: #76523F;
+  --yellow-dim: #716344;
+  --green-dim:  #4D644C;
+  --cyan-dim:   #456762;
+  --blue-dim:   #465B78;
+  --purple-dim: #5E4C70;
+  --pink-dim:   #70465D;
+}
+
 :root[data-theme="gruvbox"] {
   --bg: #1d2021;
   --bg_s: #282828;
