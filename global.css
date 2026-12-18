@@ -1,6 +1,6 @@
 :root {
-  --swan: #ffd1dc;
-  --woof: #8c7f70;
+  --swan: #F28FA8;
+  --woof: #F2B38D;
 
   /* Base00–Base07 */
   --bg: #000000; /* Base00 */
@@ -60,6 +60,9 @@
   --blue:   #AFC9E8;
   --purple: #D0B4E8;
   --pink:   #F3B6D2;
+
+  --swan: #F28FA8;
+  --woof: #F2B38D;
 
   --red-dim:    #754353;
   --orange-dim: #76523F;
@@ -420,12 +423,12 @@ body.chat {
   overflow-wrap: anywhere;
 }
 
-.woof {
-  color: var(--woof);
+.woof .username {
+	color: var(--woof);
 }
 
-.swan {
-  color: var(--swan);
+.swan .username {
+	color: var(--swan);
 }
 
 .message-form-item {
