@@ -1,96 +1,81 @@
-# Mini Library
+% Bookshelf
 
-I don\'t own many books; this list exists however for me to not forget
+I don\'t own many books; this list, of one of my bookshelves, exists however for me to not forget
 the order in which I arrange them and to remember the ones I have lended
 out.
 
 I have not read nor do I necessarily agree with all of these.
 
-## Hardcover
+# Top
 
 - Anna Karenina - Leo Tolstoy
-- Meditations - Marcus Aurelius
+- The Gospels, Word on Fire Bible
+- Jane Eyre - Charlotte Brontë
 - Frankenstein - Mary Shelley
 - Wuthering Heights - Emily Brontë
-- Dracula - Bram Stoker
-- Lingua Latina Per Se Illustrata Pars 1: Familia Romana - Hans H.
-  Ørberg
-
-## Paperback
-
-### Wordsworth Editions
-
 - The House of the Dead & The Gambler - Fyodor Dostoevsky
 - Crime and Punishment - Fyodor Dostoevsky
 - The Idiot - Fyodor Dostoevsky
-- Notes from Underground - Fyodor Dostoevsky
 - Devils - Fyodor Dostoevsky
+- Notes From Underground - Fyodor Dostoevsky
 - The Karamazov Brothers - Fyodor Dostoevsky
-- Oliver Twist - Charles Dickens
-- The Hound of the Baskervilles & The Valley of Fear - Arthur Conan
-  Doyle
-
-### Penguin Classics
-
-- Fear and Trembling - Søren Kierkegaard
 - The Sign of Four - Arthur Conan Doyle
+- Fear and Trembling - Søren Kierkegaard
 - Meditations - René Descartes
+- Beyond Good and Evil - Friedrih Nietzsche
 - The Hound of the Baskervilles - Arthur Conan Doyle
-- Beyond Good and Evil - Friedrich Nietzsche
-- The Communist Manifesto - Karl Marx & Friedrich Engels
-- Wuthering Heights - Emily Brontë
+- The Communist Manifesto - Karl Marx and Friedrich Engels
+- Romeo and Juliet - William Shakespeare
 - The History of the Church - Eusebius
+- Wuthering Heights - Emily Brontë
 - Crime and Punishment - Fyodor Dostoevsky
+- The Divine Comedy - Dante
+
+# Middle
+
 - The Brothers Karamazov - Fyodor Dostoevsky
-- The Count of Monte Cristo - Alexandre Dumas
 - War and Peace - Leo Tolstoy
-- Master and Man and Other stories - Leo Tolstoy
+- The Count of Monte Cristo - Alexandre Dumas
+- Master and Man and Other Stories - Leo Tolstoy
 - Twenty Thousand Leagues Under the Sea - Jules Verne
 - Shirley - Charlotte Brontë
-- City of God - St. Augustine
-- The Picture of Dorian Gray - Oscar Wilde
-
-### Penguin Modern Classics
-
+- City of God - Saint Augustine
 - The First Man - Albert Camus
-- Of Mice and Men - John Steinbeck
-
-### Oxford World Classics
-
-- The Consolation of Philosophy - St. Boethius
+- The Picture of Dorian Gray - OscarW Wilde
+- The Return of Sherlock Holmes - Arthur Conan Doyle
+- The Hound of the Baskervilles & The Valley of Fear - Arthur Conan Doyle
+- Oliver Twist - Charles Dickens
+- The Consolation of Philosophy - Boethius
 - The Nicomachean Ethics - Aristotle
-- Selected Philosophical Writings - St. Thomas Aquinas
-- The Republic - Plato
+- Selected Philosophical Writings - Thomas Aquinas
+- Republic - Plato
+- 12 Rules For Life - Jordan B. Peterson
+- Beyond Order - Jordan B. Peterson
+- The Hobbit - J.R.R. Tolkien
+- The Two Towers - J.R.R. Tolkien
+- The Return of the King - J.R.R. Tolkien
+- Don Quixote - Miguel de Cervantes
 
-### Fingerprint Classics
+# Bottom
 
 - Anna Karenina - Leo Tolstoy
 - War and Peace - Leo Tolstoy
-- Agnes Grey - Anne Brontë
-- 1984 - George Orwell
-- Animal Farm - George Orwell
-
-### Collins Classics
-
-- A Study in Scarlet - Arthur Conan Doyle
-- The Case-Book of Sherlock Holmes - Arthur Conan Doyle
-- Confessions - St. Augustine
-
-### Other
-
-- The Word on Fire Bible: The Gospels
 - The Return of Sherlock Holmes - Arthur Conan Doyle
 - The Memoirs of Sherlock Holmes - Arthur Conan Doyle
+- Pinocchio - Carlo Collodi
+- Julius Ceaser - William Shakespeare
 - Jane Eyre - Charlotte Brontë
-- The strange Case of Dr. Jekyll and Mr. Hyde - Robert Louis Stevenson
-- Pride and Prejudice - Jane Austen
-- Don Quixote - Miguel de Cervantes
-- 12 Rules for Life - Jordan B. Peterson
-- For Whom the Bell Tolls - Ernest Hemingway
+- The Strange Case of Dr. Jekyll and Mr. Hyde - R.L. Stevenson
+- The Diary of a Young Girl - Anne Frank
+- Journey to the Centre of the Earth - Jules Verne
+- Agnes Grey - Anne Brontë
+- Animal Farm - George Orwell
+- 1984 - George Orwell
+- Of Mice and Men - John Steinbeck
 - The Adventures of Sherlock Holmes - Arthur Conan Doyle
+- For Whom the Bell Tolls - Ernest Hemingway
+- Alice's Adventures in Wonderland - Lewis Carroll
+- The Great Gatsby - F. Scott Fitzgerald
+- Confessions - Saint Augustine
 - Brave New World - Aldous Huxley
-- No Longer Human - Osamu Dazai
-- Julius Caesar - William Shakespeare
-- The C Programming Language Second Edition - Brian W. Kernighan, Dennis M. Ritche
-- Everything You Always Wanted to Know About Mathematics - Brendan W.
-  Sullivan with Prof. John Mackey
+- Only Dull People Are Brilliant at Breakfast - Oscar Wilde
