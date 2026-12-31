@@ -10,6 +10,135 @@
 		<atom:link href="https://lewoof.xyz/posts/feed.xml" rel="self"
 			type="application/rss+xml" />
 		<item>
+			<title>A used laptop</title>
+			<link>https://lewoof.xyz/posts/old-laptop.html</link>
+			<description>I bought a used laptop from 2018
+recently.</description>
+			<guid isPermaLink="false">lewoof-posts-old-laptop</guid>
+			<pubDate>Thu, 31 Dec 2026 13:23:00 GMT</pubDate>
+			<content:encoded><![CDATA[<h1 id="elitebook">Elitebook</h1>
+      <p>Last month, my friend was selling his barely used HP Elitebook
+      from 2018 for $150. I bought it for my sister. I have been wanting
+      to buy her a laptop for a good while now. She’s going into sixth
+      form, and mostly due to other expenses taking over and the prices
+      of computers, she has never had a computer of her own. Before
+      that, in August 2026, I travelled for days with a friend of mine
+      to buy a used Asus TUF F15 from 2022 for around $660 — a price no
+      other laptop with similar specifications could match at that time.
+      He has been having a great time with it, which is not surprising:
+      TUF laptops are performant,and 2022 wasn’t that long ago.</p>
+      <p>I did not have great expectations for the Elitebook however. It
+      is an Elitebook 849 G5 from 2018, has a mobile quad-core i5, 16 GB
+      RAM, and a 512GB NVME SSD. My main concern was the CPU. Contrary
+      to what I had expected, it performs very well for what I paid. The
+      only games she was interested in were Minecraft and Stardew
+      Valley, both of which, being native to Linux, ran really well.
+      Minecraft Java Edition (with the Fabulously Optimized mod-pack on
+      Modrinth) was able to provide a stable 60 FPS when it was set as
+      the maximum (since the display built in runs at 60Hz), and reached
+      nearly 180 FPS when FPS was not limited.</p>
+      <p>One does not expect to play Minecraft with shaders when buying
+      a laptop for $150. This one, however, did manage to run around 20
+      FPS with a few popular shaders (Photon, Complementary, BSL). It is
+      not as fun to play at that framerate, but works well for taking
+      screenshots. It has a 1080p IPS display, which looks good, and
+      quite frankly better than my external monitor. My laptop has an
+      OLED display, and having played Hollow Knight and Minecraft on
+      both, I did not feel that it looked worse on the Elitebook.</p>
+      <p>There was never a noticable heating up of the laptop during any
+      of the games.</p>
+      <p>It struggled to run Skyrim at the absolute lowest settings,
+      with Proton — my siter uses CachyOS. I fear the problem is with
+      the Proton setup, as Hollow Knight also struggled with Proton but
+      ran flawlessly with barely any resource usage on Steam Linux
+      Runtime. If you, the reader, have any ideas as to what may be the
+      cause of such an old game being unplayable with Proton, do reach
+      out to me via email: <a
+      href="mailto:contact@lewoof.xyz">contact@lewoof.xyz</a>.</p>
+      <p>Other than very light gaming as described above which it
+      handles well, she simply wants to browse the web, download PDFs,
+      print them, and take notes: all of which — except browsing the
+      web, thanks to how unnecessarily complex and overloading it is —
+      almost any device could handle. The built in keyboard is not great
+      to type on, but it does have a trackpoint which is fun to use, and
+      the trackpad, while it has buttons also is clickable in its
+      entirety. She uses a mechanical keyboard, and on the desk it feels
+      just right for a student’s laptop.</p>
+      <p>I do not know how it would perform on Windows, and I quite
+      frankly do not care. There has never been a moment where she
+      wanted anything from Windows, and she seems to prefer CachyOS.</p>
+      <p>I will not comment on what distribution you should use. I
+      suggested CachyOS to her because it looked simple and is based on
+      Arch Linux (which I use). Fortunately it has been performant.</p>
+      <p>The fact that it comes with a slot to insert a SIM card was a
+      pleasant surprise. Opening it up, I discovered it has a modem, and
+      the RAM is slotted with an additional slot left open to expand.
+      Now single channel 16GB is not as good as an 8GB + 8GB
+      configuration, but I appreciate the fact that it can be expanded
+      to 32GB when possible. 16GB however, is plenty on Linux — I have
+      32GB on my laptop and I rarely use more than 8, even with several
+      websites and Steam open (the worst offenders to RAM
+      efficiency).</p>
+      <p>Good I/O seems to be a thing of the past, and this laptop
+      certainly made me feel nostalgic for a time when I could not
+      afford a laptop. Elitebook is not a niche series of laptops that
+      you would expect it to have ports that only enthusiasts would
+      generally care about in the current day, but it makes me happy to
+      see a good collection of ports and slots in a laptop that is as
+      simple as it is. I read from a Penguin selection of Oscar Wilde
+      recently the following quote: “A fashion is merely a form of
+      ugliness so absolutely unbearable that we have to alter it every
+      six months!” This I feel applies more than spoken about to
+      computer designs of the current day. The obsession with how slim a
+      device is at the cost of I/O is quite ridiculous, and ugly.
+      Attached below are pictures I took of the laptop when I bought it
+      from my friend.</p>
+      <p><img src="../assets/images/posts/old-laptop/right-side.jpg"
+      alt="Right side" /> <img
+      src="../assets/images/posts/old-laptop/left-side.jpg"
+      alt="Left side" /> <img
+      src="../assets/images/posts/old-laptop/top-down.jpg"
+      alt="Top down" /></p>
+      <p>The body is entirely aluminium and feels sturdy, which is
+      definitely something to appreciate for $150.</p>
+      <h1 id="old-laptops-still-work">Old laptops still work</h1>
+      <p>Old laptops, and for that matter, most devices, still work. You
+      do not throw in the trash what still works for something new that
+      costs more and barely functions merely for how it looks or feels
+      in your head to have something new.</p>
+      <p>What I got for $150 is a lot better than what more than double
+      the price could have gotten me brand new, and that is not
+      something to ignore. Most people buying laptops are not justified
+      in the price they are paying, and I find it to be vain, and I
+      cannot stop emphasizing this, to buy something new simply for the
+      fact that it is new. I am frustrated by the idea of spending over
+      $500 for a device that one mostly uses to browse the web, or to
+      write code. At this time, when prices of new computers are
+      unreasonable, it is almost always the case that a used or
+      refurbished laptop will give you more value, even in the long run,
+      as companies have abandoned the idea of allowing expansion.</p>
+      <p>The same rule of thumb applies to smartphones, and I observe
+      that it is more commonly understood than it is with laptops.People
+      on the internet who think about what phone they should buy,
+      generally it seems, understand that for a given amount of money
+      they are more likely to find value in an old flagship than a newer
+      model.</p>
+      <p>If you are looking to buy a new laptop, consider a used one
+      with good specifications. Think about cosmetics and style after,
+      <a href="/posts/on-ricing.html#beauty-and-function">it is to give
+      in to vanity to prioritize those over its function</a>.</p>
+      <h1 id="p.s.">P.S.</h1>
+      <p>This post reads in a more casual fashion than the others, for I
+      simply wanted to show an example of what one could get used. I
+      might make a video on this in the near future.</p>
+      <p>I stated in a previous post, viz. <a
+      href="/posts/my-network"><em>My Network</em></a>, that I would
+      write a follow up. Unfortunately, my server hardware has been dead
+      for quite a while, and I do not currently have the luxury to spend
+      on fixing something meant as a hobby. I may write on it again when
+      I have a new network.</p>]]></content>
+		</item>
+		<item>
 			<title>On Ricing</title>
 			<link>https://lewoof.xyz/posts/on-ricing.html</link>
 			<description>Some thoughts on ricing, functionality, and beauty.</description>
