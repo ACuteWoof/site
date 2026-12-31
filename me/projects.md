@@ -1,4 +1,4 @@
-# Projects
+% Projects
 
 Significant projects I've worked on and/or am working on, both personal and professional.
 
